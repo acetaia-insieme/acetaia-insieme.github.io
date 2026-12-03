@@ -482,7 +482,7 @@ Nas nossas baterias, do barril menor ao maior: a A tem carvalho (15 e 20 L), cer
 ```
 
 ::: {.l lang=it}
-Appunti raccolti da Leonardo da letture scientifiche (tra cui Giudici et al., [*Balsamic Vinegars*](https://link.springer.com/book/10.1007/978-3-319-13758-2), 2015, e le slide Agroscope), dai video di al vasèl e da una lunga chiacchierata, nel dicembre 2025, con un produttore familiare esperto. Sono note di lavoro, non regole: le condividiamo perché a noi sono servite.
+Appunti raccolti da letture scientifiche (tra cui Giudici et al., [*Balsamic Vinegars*](https://link.springer.com/book/10.1007/978-3-319-13758-2), 2015, e le slide Agroscope), dai video di al vasèl e da varie chiacchierate con produttori familiari esperti. Sono note di lavoro, non regole: le condividiamo perché a noi sono servite.
 
 ### Il mosto cotto
 - **Uve**: bianche, quindi trebbiano. I lambruschi vanno bene ma alternati (due trebbiano, uno lambrusco) o in miscela 80 % trebbiano e 20 % lambrusco. Mai solo uve rosse: troppi tannini, sapori troppo forti.
@@ -510,7 +510,7 @@ Appunti raccolti da Leonardo da letture scientifiche (tra cui Giudici et al., [*
 - **Taratura delle botti**: a botte vuota misurare la distanza tra bordo e fondo, poi riempire litro per litro annotando i centimetri. Da allora basta una misura dal bordo al livello per sapere quanti litri ci sono.
 :::
 ::: {.l lang=en}
-Notes collected by Leonardo from scientific reading (including Giudici et al., [*Balsamic Vinegars*](https://link.springer.com/book/10.1007/978-3-319-13758-2), 2015, and the Agroscope slides), from the al vasèl videos and from a long conversation, in December 2025, with an experienced family producer. They are working notes, not rules: we share them because they helped us.
+Notes collected from scientific reading (including Giudici et al., [*Balsamic Vinegars*](https://link.springer.com/book/10.1007/978-3-319-13758-2), 2015, and the Agroscope slides), from the al vasèl videos and from several conversations with experienced family producers. They are working notes, not rules: we share them because they helped us.
 
 ### Cooked must
 - **Grapes**: white, that is Trebbiano. Lambrusco is fine but alternated (two Trebbiano, one Lambrusco) or blended 80 % Trebbiano and 20 % Lambrusco. Never red grapes only: too many tannins, too strong flavours.
@@ -538,7 +538,7 @@ Notes collected by Leonardo from scientific reading (including Giudici et al., [
 - **Barrel calibration**: with the barrel empty, measure rim to bottom, then fill litre by litre noting the centimetres. From then on a single rim-to-level measurement tells how many litres are inside.
 :::
 ::: {.l lang=de}
-Notizen, die Leonardo aus wissenschaftlicher Lektüre (u. a. Giudici et al., [*Balsamic Vinegars*](https://link.springer.com/book/10.1007/978-3-319-13758-2), 2015, und die Agroscope-Folien), aus den al vasèl-Videos und aus einem langen Gespräch im Dezember 2025 mit einem erfahrenen Familienproduzenten gesammelt hat. Es sind Arbeitsnotizen, keine Regeln: wir teilen sie, weil sie uns geholfen haben.
+Notizen aus wissenschaftlicher Lektüre (u. a. Giudici et al., [*Balsamic Vinegars*](https://link.springer.com/book/10.1007/978-3-319-13758-2), 2015, und die Agroscope-Folien), aus den al vasèl-Videos und aus mehreren Gesprächen mit erfahrenen Familienproduzenten. Es sind Arbeitsnotizen, keine Regeln: wir teilen sie, weil sie uns geholfen haben.
 
 ### Der gekochte Most
 - **Trauben**: weiße, also Trebbiano. Lambrusco ist gut, aber abgewechselt (zwei Trebbiano, ein Lambrusco) oder als Mischung 80 % Trebbiano und 20 % Lambrusco. Nie nur rote Trauben: zu viele Tannine, zu kräftige Aromen.
@@ -566,7 +566,7 @@ Notizen, die Leonardo aus wissenschaftlicher Lektüre (u. a. Giudici et al., [*B
 - **Fasskalibrierung**: bei leerem Fass den Abstand Rand–Boden messen, dann Liter für Liter füllen und die Zentimeter notieren. Danach genügt eine Messung vom Rand zum Füllstand, um die Liter zu kennen.
 :::
 ::: {.l lang=es}
-Apuntes recogidos por Leonardo a partir de lecturas científicas (entre ellas Giudici et al., [*Balsamic Vinegars*](https://link.springer.com/book/10.1007/978-3-319-13758-2), 2015, y las diapositivas de Agroscope), de los vídeos de al vasèl y de una larga charla, en diciembre de 2025, con un productor familiar experto. Son notas de trabajo, no reglas: las compartimos porque a nosotros nos han servido.
+Apuntes recogidos a partir de lecturas científicas (entre ellas Giudici et al., [*Balsamic Vinegars*](https://link.springer.com/book/10.1007/978-3-319-13758-2), 2015, y las diapositivas de Agroscope), de los vídeos de al vasèl y de varias charlas con productores familiares expertos. Son notas de trabajo, no reglas: las compartimos porque a nosotros nos han servido.
 
 ### El mosto cocido
 - **Uvas**: blancas, es decir, trebbiano. Los lambruscos van bien pero alternados (dos de trebbiano, uno de lambrusco) o en mezcla 80 % trebbiano y 20 % lambrusco. Nunca solo uvas tintas: demasiados taninos, sabores demasiado fuertes.
@@ -594,7 +594,7 @@ Apuntes recogidos por Leonardo a partir de lecturas científicas (entre ellas Gi
 - **Calibrado de los barriles**: con el barril vacío medir la distancia entre el borde y el fondo, después llenar litro a litro anotando los centímetros. A partir de entonces basta una medida del borde al nivel para saber cuántos litros hay.
 :::
 ::: {.l lang=fr}
-Notes recueillies par Leonardo à partir de lectures scientifiques (dont Giudici et al., [*Balsamic Vinegars*](https://link.springer.com/book/10.1007/978-3-319-13758-2), 2015, et les diapositives Agroscope), des vidéos d'al vasèl et d'une longue conversation, en décembre 2025, avec un producteur familial expérimenté. Ce sont des notes de travail, pas des règles : nous les partageons parce qu'elles nous ont été utiles.
+Notes recueillies à partir de lectures scientifiques (dont Giudici et al., [*Balsamic Vinegars*](https://link.springer.com/book/10.1007/978-3-319-13758-2), 2015, et les diapositives Agroscope), des vidéos d'al vasèl et de plusieurs conversations avec des producteurs familiaux expérimentés. Ce sont des notes de travail, pas des règles : nous les partageons parce qu'elles nous ont été utiles.
 
 ### Le moût cuit
 - **Raisins** : blancs, donc trebbiano. Les lambruscos conviennent, mais en alternance (deux trebbiano, un lambrusco) ou en mélange 80 % trebbiano et 20 % lambrusco. Jamais uniquement des raisins rouges : trop de tanins, des saveurs trop fortes.
@@ -622,7 +622,7 @@ Notes recueillies par Leonardo à partir de lectures scientifiques (dont Giudici
 - **Étalonnage des fûts** : fût vide, mesurer la distance entre le bord et le fond, puis remplir litre par litre en notant les centimètres. Ensuite, une seule mesure du bord au niveau suffit pour savoir combien de litres il y a.
 :::
 ::: {.l lang=pt}
-Anotações reunidas por Leonardo a partir de leituras científicas (entre elas Giudici et al., [*Balsamic Vinegars*](https://link.springer.com/book/10.1007/978-3-319-13758-2), 2015, e os slides da Agroscope), dos vídeos de al vasèl e de uma longa conversa, em dezembro de 2025, com um produtor familiar experiente. São notas de trabalho, não regras: nós as compartilhamos porque para nós foram úteis.
+Anotações reunidas a partir de leituras científicas (entre elas Giudici et al., [*Balsamic Vinegars*](https://link.springer.com/book/10.1007/978-3-319-13758-2), 2015, e os slides da Agroscope), dos vídeos de al vasèl e de várias conversas com produtores familiares experientes. São notas de trabalho, não regras: nós as compartilhamos porque para nós foram úteis.
 
 ### O mosto cozido
 - **Uvas**: brancas, portanto trebbiano. Os lambruscos servem, mas alternados (dois trebbiano, um lambrusco) ou em mistura de 80 % trebbiano e 20 % lambrusco. Nunca só uvas tintas: taninos demais, sabores fortes demais.
