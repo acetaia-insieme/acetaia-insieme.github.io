@@ -63,6 +63,10 @@ table.ai thead th { background: var(--ai-wine); color:#f7efe3; font-weight: 600;
 .table-wrap { overflow-x:auto; }
 .legend-wood { display:flex; flex-wrap:wrap; gap:.6rem 1.2rem; margin:.5rem 0 1rem; font-size:.9rem; }
 .legend-wood span::before { content:""; display:inline-block; width:14px; height:14px; border-radius:3px; margin-right:.4rem; vertical-align:-2px; background: var(--c); border:1px solid rgba(0,0,0,.25); }
+.scalarita { margin: 1rem auto 2rem; max-width: 900px; }
+.scalarita .scal-label { font-weight:700; margin:1.25rem 0 0; text-align:center; }
+.scalarita-svg { width:100%; height:auto; display:block; margin:.25rem auto 0; }
+.scalarita figcaption { font-size:.9rem; opacity:.85; margin-top:.75rem; }
 .battery-svg { width:100%; height:auto; max-width: 900px; display:block; margin: .5rem auto 1.5rem; }
 
 /* timeline */
