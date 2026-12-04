@@ -79,6 +79,14 @@ table.ai thead th { background: var(--ai-wine); color:#f7efe3; font-weight: 600;
 .scalarita .scal-label { font-weight:700; margin:1.25rem 0 0; text-align:center; }
 .scalarita-svg { width:100%; height:auto; display:block; margin:.25rem auto 0; }
 .scalarita figcaption { font-size:.9rem; opacity:.85; margin-top:.75rem; }
+.notiziari { margin:1.5rem auto 1rem; max-width:900px; }
+.notiziari-svg { width:100%; height:auto; display:block; }
+.notiziari figcaption, .madre-note { font-size:.9rem; opacity:.85; margin-top:.75rem; }
+.madre-box { max-width:900px; margin:1.25rem auto 2rem; }
+.madre-table { border-collapse:collapse; width:100%; max-width:640px; margin:.5rem auto; }
+.madre-table th, .madre-table td { border-bottom:1px solid rgba(128,128,128,.35); padding:.4rem .7rem; text-align:center; }
+.madre-table thead th { font-weight:700; }
+.madre-table tbody th { text-align:left; font-weight:600; }
 .battery-svg { width:100%; height:auto; max-width: 900px; display:block; margin: .5rem auto 1.5rem; }
 
 /* timeline */

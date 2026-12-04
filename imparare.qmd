@@ -20,39 +20,6 @@ include-in-header:
 <div id="balsamico" class="tab-anchor"></div>
 ```
 
-::: {.l lang=it}
-### Le fasi della produzione
-
-Dall'uva alla botticella: sei fasi, scandite dalle stagioni. È il percorso del balsamico tradizionale.
-:::
-::: {.l lang=en}
-### The production phases
-
-From the grape to the small cask: six phases, set by the seasons. It is the path of traditional balsamic vinegar.
-:::
-::: {.l lang=de}
-### Die Phasen der Herstellung
-
-Von der Traube zum Fässchen: sechs Phasen, vorgegeben von den Jahreszeiten. Es ist der Weg des traditionellen Balsamessigs.
-:::
-::: {.l lang=es}
-### Las fases de la producción
-
-De la uva al barrilito: seis fases, marcadas por las estaciones. Es el recorrido del balsámico tradicional.
-:::
-::: {.l lang=fr}
-### Les phases de la production
-
-Du raisin au petit fût : six phases, rythmées par les saisons. C'est le parcours du balsamique traditionnel.
-:::
-::: {.l lang=pt}
-### As fases da produção
-
-Da uva ao barrilete: seis fases, marcadas pelas estações. É o percurso do balsâmico tradicional.
-:::
-
-{{< include assets/fasi.html >}}
-
 ```{=html}
 <h3><span class="l" lang="it">I quattro passi, in uno schema</span><span class="l" lang="en">The four steps, in one diagram</span><span class="l" lang="de">Die vier Schritte, in einem Schema</span><span class="l" lang="es">Los cuatro pasos, en un esquema</span><span class="l" lang="fr">Les quatre étapes, en un schéma</span><span class="l" lang="pt">Os quatro passos, em um esquema</span></h3>
 <p><small><span class="l" lang="it">Schema rielaborato dalla Fig. 5.1 di Giudici, Lemmetti e Mazza (2015): cottura del mosto, fermentazione alcolica del mosto cotto, ossidazione acetica del vino base e maturazione. Lieviti e batteri acetici non convivono: l'acido acetico inibisce i lieviti e i lieviti tolgono l'ossigeno ai batteri, per questo i due passi biologici vanno tenuti separati.</span><span class="l" lang="en">Diagram adapted from Fig. 5.1 in Giudici, Lemmetti and Mazza (2015): must cooking, alcoholic fermentation of the cooked must, acetic oxidation of the base wine and maturing. Yeasts and acetic acid bacteria do not coexist: acetic acid inhibits yeasts and yeasts deprive the bacteria of oxygen, which is why the two biological steps are kept separate.</span><span class="l" lang="de">Schema nach Abb. 5.1 in Giudici, Lemmetti und Mazza (2015): Mostkochen, alkoholische Gärung des gekochten Mosts, Essigoxidation des Grundweins und Reifung. Hefen und Essigsäurebakterien vertragen sich nicht: Essigsäure hemmt die Hefen, und die Hefen entziehen den Bakterien den Sauerstoff, deshalb werden die beiden biologischen Schritte getrennt gehalten.</span><span class="l" lang="es">Esquema reelaborado a partir de la Fig. 5.1 de Giudici, Lemmetti y Mazza (2015): cocción del mosto, fermentación alcohólica del mosto cocido, oxidación acética del vino base y maduración. Levaduras y bacterias acéticas no conviven: el ácido acético inhibe las levaduras y las levaduras quitan el oxígeno a las bacterias, por eso los dos pasos biológicos deben mantenerse separados.</span><span class="l" lang="fr">Schéma adapté de la Fig. 5.1 de Giudici, Lemmetti et Mazza (2015) : cuisson du moût, fermentation alcoolique du moût cuit, oxydation acétique du vin de base et maturation. Levures et bactéries acétiques ne cohabitent pas : l'acide acétique inhibe les levures et les levures privent les bactéries d'oxygène ; c'est pourquoi les deux étapes biologiques doivent être tenues séparées.</span><span class="l" lang="pt">Esquema reelaborado a partir da Fig. 5.1 de Giudici, Lemmetti e Mazza (2015): cozimento do mosto, fermentação alcoólica do mosto cozido, oxidação acética do vinho base e maturação. Leveduras e bactérias acéticas não convivem: o ácido acético inibe as leveduras e as leveduras tiram o oxigênio das bactérias, por isso os dois passos biológicos devem ser mantidos separados.</span></small></p>
@@ -115,7 +82,42 @@ Da uva ao barrilete: seis fases, marcadas pelas estações. É o percurso do bal
 <rect x="870" y="70" width="90" height="46" rx="8" fill="#5a1e26"/><text x="915" y="99" text-anchor="middle" font-size="15" font-weight="700" fill="#fff" font-family="Source Sans 3, sans-serif"><tspan class="l" lang="it">Balsamico</tspan><tspan class="l" lang="en">Balsamic</tspan><tspan class="l" lang="de">Balsamico</tspan><tspan class="l" lang="es">Balsámico</tspan><tspan class="l" lang="fr">Balsamique</tspan><tspan class="l" lang="pt">Balsâmico</tspan></text>
 </svg>
 <p><small><span class="l" lang="it">Rappresentazione schematica del processo di produzione dell'aceto balsamico tradizionale. Figura modificata dalla Fig. 5.2 di Giudici P., Lemmetti F., Mazza S. (2015), <a href="https://link.springer.com/book/10.1007/978-3-319-13758-2"><em>Balsamic Vinegars: Tradition, Technology, Trade</em></a>, Springer. Dal paiolo al vino base, dal vino base all'aceto base nella botte madre, poi gli anni nella batteria, dove ogni anno si preleva dalla botte piccola e si rincalza a cascata dalla grande.</span><span class="l" lang="en">Schematic representation of the Traditional Balsamic Vinegar production process. Figure modified from Fig. 5.2 in Giudici P., Lemmetti F., Mazza S. (2015), <a href="https://link.springer.com/book/10.1007/978-3-319-13758-2"><em>Balsamic Vinegars: Tradition, Technology, Trade</em></a>, Springer. From the cooking pot to the base wine, from the base wine to the base vinegar in the mother barrel, then the years in the battery, where every year vinegar is drawn from the small barrel and each barrel is topped up in cascade from the larger one.</span><span class="l" lang="de">Schematische Darstellung des Herstellungsprozesses des traditionellen Balsamessigs. Abbildung verändert nach Abb. 5.2 in Giudici P., Lemmetti F., Mazza S. (2015), <a href="https://link.springer.com/book/10.1007/978-3-319-13758-2"><em>Balsamic Vinegars: Tradition, Technology, Trade</em></a>, Springer. Vom Kochkessel zum Grundwein, vom Grundwein zum Grundessig im Mutterfass, dann die Jahre in der Batterie, wo jedes Jahr aus dem kleinen Fass entnommen und in Kaskade aus dem größeren nachgefüllt wird.</span><span class="l" lang="es">Representación esquemática del proceso de producción del vinagre balsámico tradicional. Figura modificada a partir de la Fig. 5.2 de Giudici P., Lemmetti F., Mazza S. (2015), <a href="https://link.springer.com/book/10.1007/978-3-319-13758-2"><em>Balsamic Vinegars: Tradition, Technology, Trade</em></a>, Springer. Del caldero al vino base, del vino base al vinagre base en la barrica madre, y después los años en la batería, donde cada año se extrae del barril pequeño y se rellena en cascada desde el grande.</span><span class="l" lang="fr">Représentation schématique du processus de production du vinaigre balsamique traditionnel. Figure modifiée d'après la Fig. 5.2 de Giudici P., Lemmetti F., Mazza S. (2015), <a href="https://link.springer.com/book/10.1007/978-3-319-13758-2"><em>Balsamic Vinegars: Tradition, Technology, Trade</em></a>, Springer. Du chaudron au vin de base, du vin de base au vinaigre de base dans le fût mère, puis les années dans la batterie, où chaque année on prélève dans le petit fût et on remplit en cascade à partir du grand.</span><span class="l" lang="pt">Representação esquemática do processo de produção do vinagre balsâmico tradicional. Figura modificada a partir da Fig. 5.2 de Giudici P., Lemmetti F., Mazza S. (2015), <a href="https://link.springer.com/book/10.1007/978-3-319-13758-2"><em>Balsamic Vinegars: Tradition, Technology, Trade</em></a>, Springer. Do caldeirão ao vinho base, do vinho base ao vinagre base no barril-mãe, depois os anos na bateria, onde todo ano se retira do barril pequeno e se faz a reposição em cascata a partir do grande.</span></small></p>
+```
 
+::: {.l lang=it}
+### Le fasi della produzione
+
+Dall'uva alla botticella: sei fasi, scandite dalle stagioni. È il percorso del balsamico tradizionale.
+:::
+::: {.l lang=en}
+### The production phases
+
+From the grape to the small cask: six phases, set by the seasons. It is the path of traditional balsamic vinegar.
+:::
+::: {.l lang=de}
+### Die Phasen der Herstellung
+
+Von der Traube zum Fässchen: sechs Phasen, vorgegeben von den Jahreszeiten. Es ist der Weg des traditionellen Balsamessigs.
+:::
+::: {.l lang=es}
+### Las fases de la producción
+
+De la uva al barrilito: seis fases, marcadas por las estaciones. Es el recorrido del balsámico tradicional.
+:::
+::: {.l lang=fr}
+### Les phases de la production
+
+Du raisin au petit fût : six phases, rythmées par les saisons. C'est le parcours du balsamique traditionnel.
+:::
+::: {.l lang=pt}
+### As fases da produção
+
+Da uva ao barrilete: seis fases, marcadas pelas estações. É o percurso do balsâmico tradicional.
+:::
+
+{{< include assets/fasi.html >}}
+
+```{=html}
 <div class="callout-ai curio">
   <p class="eyebrow"><span class="l" lang="it">Curiosità</span><span class="l" lang="en">Curiosity</span><span class="l" lang="de">Kuriosum</span><span class="l" lang="es">Curiosidades</span><span class="l" lang="fr">Curiosités</span><span class="l" lang="pt">Curiosidade</span></p>
   <div class="curio-grid">
@@ -237,7 +239,7 @@ Não confundir com o *Aceto Balsamico di Modena IGP*, um produto industrial de v
 </svg></div>
   <div id="map"></div>
 </div>
-<p><small><span class="l" lang="it">A sinistra l'Italia con l'Emilia-Romagna e le due province DOP; a destra la mappa interattiva con i confini delle province di Modena e Reggio Emilia. L'acetaia si trova in Via Sott'Argine 26, Ponte Motta, frazione di Cavezzo, provincia di Modena, nella pianura a nord di Modena lungo il Secchia. Mappa: OpenStreetMap; confini: ISTAT via openpolis.</span><span class="l" lang="en">Left: Italy with Emilia-Romagna and the two PDO provinces; right: the interactive map with the boundaries of the provinces of Modena and Reggio Emilia. The acetaia is at Via Sott'Argine 26, Ponte Motta, frazione di Cavezzo, provincia di Modena (Ponte Motta is a hamlet of Cavezzo), in the plain north of Modena along the Secchia. Map: OpenStreetMap; boundaries: ISTAT via openpolis.</span><span class="l" lang="de">Links Italien mit der Emilia-Romagna und den beiden DOP-Provinzen; rechts die interaktive Karte mit den Grenzen der Provinzen Modena und Reggio Emilia. Die Acetaia liegt in Via Sott'Argine 26, Ponte Motta, frazione di Cavezzo, provincia di Modena (Ponte Motta ist ein Ortsteil von Cavezzo), in der Ebene nördlich von Modena am Secchia. Karte: OpenStreetMap; Grenzen: ISTAT via openpolis.</span><span class="l" lang="es">A la izquierda, Italia con Emilia-Romaña y las dos provincias DOP; a la derecha, el mapa interactivo con los límites de las provincias de Módena y Reggio Emilia. La acetaia está en Via Sott'Argine 26, Ponte Motta, frazione di Cavezzo, provincia di Modena (Ponte Motta es una pedanía de Cavezzo), en la llanura al norte de Módena junto al Secchia. Mapa: OpenStreetMap; límites: ISTAT vía openpolis.</span><span class="l" lang="fr">À gauche, l'Italie avec l'Émilie-Romagne et les deux provinces AOP ; à droite, la carte interactive avec les limites des provinces de Modène et de Reggio Emilia. L'acetaia se trouve Via Sott'Argine 26, Ponte Motta, frazione di Cavezzo, provincia di Modena (Ponte Motta est un hameau de Cavezzo), dans la plaine au nord de Modène, le long du Secchia. Carte : OpenStreetMap ; limites : ISTAT via openpolis.</span><span class="l" lang="pt">À esquerda, a Itália com a Emília-Romanha e as duas províncias DOP; à direita, o mapa interativo com os limites das províncias de Módena e Reggio Emilia. A acetaia fica na Via Sott'Argine 26, Ponte Motta, frazione di Cavezzo, provincia di Modena (Ponte Motta é um distrito de Cavezzo), na planície ao norte de Módena ao longo do Secchia. Mapa: OpenStreetMap; limites: ISTAT via openpolis.</span></small></p>
+<p><small><span class="l" lang="it">A sinistra l'Italia con l'Emilia-Romagna e le due province DOP; a destra la mappa interattiva con i confini delle province di Modena e Reggio Emilia. L'acetaia si trova in Via Sott\'Argine 26, Ponte Motta, frazione di Cavezzo, provincia di Modena, nella pianura a nord di Modena lungo il Secchia. Mappa: OpenStreetMap; confini: ISTAT via openpolis.</span><span class="l" lang="en">Left: Italy with Emilia-Romagna and the two PDO provinces; right: the interactive map with the boundaries of the provinces of Modena and Reggio Emilia. The acetaia is at Via Sott'Argine 26, Ponte Motta, frazione di Cavezzo, provincia di Modena (Ponte Motta is a hamlet of Cavezzo), in the plain north of Modena along the Secchia. Map: OpenStreetMap; boundaries: ISTAT via openpolis.</span><span class="l" lang="de">Links Italien mit der Emilia-Romagna und den beiden DOP-Provinzen; rechts die interaktive Karte mit den Grenzen der Provinzen Modena und Reggio Emilia. Die Acetaia liegt in Via Sott'Argine 26, Ponte Motta, frazione di Cavezzo, provincia di Modena (Ponte Motta ist ein Ortsteil von Cavezzo), in der Ebene nördlich von Modena am Secchia. Karte: OpenStreetMap; Grenzen: ISTAT via openpolis.</span><span class="l" lang="es">A la izquierda, Italia con Emilia-Romaña y las dos provincias DOP; a la derecha, el mapa interactivo con los límites de las provincias de Módena y Reggio Emilia. La acetaia está en Via Sott'Argine 26, Ponte Motta, frazione di Cavezzo, provincia di Modena (Ponte Motta es una pedanía de Cavezzo), en la llanura al norte de Módena junto al Secchia. Mapa: OpenStreetMap; límites: ISTAT vía openpolis.</span><span class="l" lang="fr">À gauche, l'Italie avec l'Émilie-Romagne et les deux provinces AOP ; à droite, la carte interactive avec les limites des provinces de Modène et de Reggio Emilia. L'acetaia se trouve Via Sott'Argine 26, Ponte Motta, frazione di Cavezzo, provincia di Modena (Ponte Motta est un hameau de Cavezzo), dans la plaine au nord de Modène, le long du Secchia. Carte : OpenStreetMap ; limites : ISTAT via openpolis.</span><span class="l" lang="pt">À esquerda, a Itália com a Emília-Romanha e as duas províncias DOP; à direita, o mapa interativo com os limites das províncias de Módena e Reggio Emilia. A acetaia fica na Via Sott'Argine 26, Ponte Motta, frazione di Cavezzo, provincia di Modena (Ponte Motta é um distrito de Cavezzo), na planície ao norte de Módena ao longo do Secchia. Mapa: OpenStreetMap; limites: ISTAT via openpolis.</span></small></p>
 ```
 
 ## [Volume delle botti]{.l lang=it}[Barrel volume]{.l lang=en}[Fassvolumen]{.l lang=de}[Volumen de los barriles]{.l lang=es}[Volume des fûts]{.l lang=fr}[Volume dos barris]{.l lang=pt}
@@ -652,6 +654,63 @@ Anotações reunidas a partir de leituras científicas (entre elas Giudici et al
 
 {{< include assets/scalarita.html >}}
 
+::: {.l lang=it}
+### Cosa dicono i vecchi Notiziari
+
+- **Mosto cotto.** Si cuoce fino a circa 30 °Brix. Per le botti madre la Consorteria usa mosto già fermentato, con densità non superiore a 23–28 °Brix (*Notiziario*, aprile 2008, p. 4).
+- **Avvio e acetificazione.** I barili nuovi si sterilizzano e si impregnano per circa un mese con aceto forte; poi si riempiono con una miscela di aceto forte di fresca fermentazione e mosto cotto, in proporzioni tali che R (Brix diviso acidità) sia circa 13. Un barile aggiunto senza impregnarlo non acetifica e disturba anche i barili vicini (maggio 1988, p. 5–6).
+- **Il ritmo dell'anno.** Innesto del mosto cotto con i fermenti acetici in primavera, pulizia dei barili in estate, rincalzi e travasi in autunno a luna calante, raccolta del prodotto pronto in inverno (L. Loli Palazzini, aprile 1998).
+- **Invecchiamento.** Brix e acidità crescono dal barile grande al piccolo, mentre R cala da circa 12–14 a circa 7. In una batteria regolare il Brix va da circa 40 a 70 e l'acidità da 3,3 a 10 gradi (F. Saccani, ottobre 1993). Un barile fuori linea si corregge sostituendone il 5–20 % con aceto forte (se R è troppo alto) o con mosto cotto (se è troppo basso) (maggio 1988).
+- **I campioni del Palio.** I finalisti del 1988 avevano acidità 8,5–10, 65–70 °Brix e R tra 6,5 e 8. Dal 1988 la Consorteria nota una deriva verso il dolce e nel 1996 ha fissato soglie chimiche decennali, da R massimo 12,89 nel 1997 a 8,52 nel 2006 (ottobre 1996).
+:::
+::: {.l lang=en}
+### What the old Newsletters say
+
+- **Cooked must.** It is cooked down to about 30 °Brix. For the mother barrels the Consorteria uses must that has already fermented, with a density no higher than 23–28 °Brix (*Notiziario*, April 2008, p. 4).
+- **Start-up and acetification.** New barrels are sterilised and soaked for about a month with strong vinegar; then they are filled with a mix of freshly fermented strong vinegar and cooked must, in proportions giving an R (Brix divided by acidity) of about 13. A barrel added without soaking does not acetify and also disturbs the neighbouring barrels (May 1988, pp. 5–6).
+- **The rhythm of the year.** Cooked must is seeded with acetic ferments in spring, barrels are cleaned in summer, topping-up and transfers are done in autumn on the waning moon, and the ready product is collected in winter (L. Loli Palazzini, April 1998).
+- **Ageing.** Brix and acidity rise from the large to the small barrel, while R falls from about 12–14 to about 7. In a regular battery Brix goes from about 40 to 70 and acidity from 3.3 to 10 degrees (F. Saccani, October 1993). A barrel out of line is corrected by replacing 5–20 % of it with strong vinegar (if R is too high) or with cooked must (if it is too low) (May 1988).
+- **The Palio samples.** The 1988 finalists had acidity 8.5–10, 65–70 °Brix and R between 6.5 and 8. Since 1988 the Consorteria has noted a drift towards sweetness and in 1996 it set ten-year chemical thresholds, from a maximum R of 12.89 in 1997 to 8.52 in 2006 (October 1996).
+:::
+::: {.l lang=de}
+### Was die alten Notiziari sagen
+
+- **Gekochter Most.** Er wird auf etwa 30 °Brix eingekocht. Für die Mutterfässer verwendet die Consorteria bereits vergorenen Most mit höchstens 23–28 °Brix (*Notiziario*, April 2008, S. 4).
+- **Start und Essigbildung.** Neue Fässer werden sterilisiert und etwa einen Monat mit starkem Essig getränkt; dann füllt man sie mit einer Mischung aus frisch vergorenem starkem Essig und gekochtem Most, so dass R (Brix geteilt durch Säure) etwa 13 beträgt. Ein ohne Tränken hinzugefügtes Fass bildet keinen Essig und stört auch die Nachbarfässer (Mai 1988, S. 5–6).
+- **Der Rhythmus des Jahres.** Impfen des gekochten Mostes mit Essigbakterien im Frühjahr, Reinigen der Fässer im Sommer, Auffüllen und Umfüllen im Herbst bei abnehmendem Mond, Entnahme des fertigen Produkts im Winter (L. Loli Palazzini, April 1998).
+- **Reifung.** Brix und Säure steigen vom großen zum kleinen Fass, während R von etwa 12–14 auf etwa 7 fällt. In einer regelmäßigen Batterie reicht der Brix-Wert von etwa 40 bis 70 und die Säure von 3,3 bis 10 Grad (F. Saccani, Oktober 1993). Ein aus der Reihe fallendes Fass wird korrigiert, indem man 5–20 % durch starken Essig (wenn R zu hoch ist) oder gekochten Most (wenn R zu niedrig ist) ersetzt (Mai 1988).
+- **Die Palio-Proben.** Die Finalisten von 1988 hatten Säure 8,5–10, 65–70 °Brix und R zwischen 6,5 und 8. Seit 1988 beobachtet die Consorteria eine Tendenz zum Süßen und führte 1996 chemische Schwellen über zehn Jahre ein, von höchstens R 12,89 im Jahr 1997 bis 8,52 im Jahr 2006 (Oktober 1996).
+:::
+::: {.l lang=es}
+### Lo que dicen los antiguos Notiziari
+
+- **Mosto cocido.** Se cuece hasta unos 30 °Brix. Para los barriles madre la Consorteria usa mosto ya fermentado, con una densidad no superior a 23–28 °Brix (*Notiziario*, abril de 2008, p. 4).
+- **Arranque y acetificación.** Los barriles nuevos se esterilizan y se impregnan durante un mes con vinagre fuerte; luego se llenan con una mezcla de vinagre fuerte de fresca fermentación y mosto cocido, en proporciones tales que R (Brix dividido por la acidez) sea de unos 13. Un barril añadido sin impregnarlo no acetifica y perturba también a los barriles vecinos (mayo de 1988, pp. 5–6).
+- **El ritmo del año.** Injerto del mosto cocido con fermentos acéticos en primavera, limpieza de los barriles en verano, rellenos y trasiegos en otoño con luna menguante, recogida del producto listo en invierno (L. Loli Palazzini, abril de 1998).
+- **Envejecimiento.** El Brix y la acidez aumentan del barril grande al pequeño, mientras que R baja de unos 12–14 a unos 7. En una batería regular el Brix va de unos 40 a 70 y la acidez de 3,3 a 10 grados (F. Saccani, octubre de 1993). Un barril fuera de línea se corrige sustituyendo el 5–20 % por vinagre fuerte (si R es demasiado alto) o por mosto cocido (si es demasiado bajo) (mayo de 1988).
+- **Las muestras del Palio.** Los finalistas de 1988 tenían acidez 8,5–10, 65–70 °Brix y R entre 6,5 y 8. Desde 1988 la Consorteria observa una deriva hacia lo dulce y en 1996 fijó umbrales químicos decenales, de R máximo 12,89 en 1997 a 8,52 en 2006 (octubre de 1996).
+:::
+::: {.l lang=fr}
+### Ce que disent les anciens Notiziari
+
+- **Moût cuit.** Il est cuit jusqu'à environ 30 °Brix. Pour les fûts mères, la Consorteria utilise un moût déjà fermenté, de densité ne dépassant pas 23–28 °Brix (*Notiziario*, avril 2008, p. 4).
+- **Démarrage et acétification.** Les fûts neufs sont stérilisés et imprégnés pendant environ un mois de vinaigre fort ; on les remplit ensuite d'un mélange de vinaigre fort de fraîche fermentation et de moût cuit, dans des proportions telles que R (Brix divisé par l'acidité) soit d'environ 13. Un fût ajouté sans imprégnation n'acétifie pas et perturbe aussi les fûts voisins (mai 1988, p. 5–6).
+- **Le rythme de l'année.** Ensemencement du moût cuit avec les ferments acétiques au printemps, nettoyage des fûts en été, rabouts et transvasements en automne en lune décroissante, récolte du produit prêt en hiver (L. Loli Palazzini, avril 1998).
+- **Vieillissement.** Le Brix et l'acidité augmentent du grand fût au petit, tandis que R passe d'environ 12–14 à environ 7. Dans une batterie régulière, le Brix va d'environ 40 à 70 et l'acidité de 3,3 à 10 degrés (F. Saccani, octobre 1993). Un fût hors ligne se corrige en remplaçant 5–20 % par du vinaigre fort (si R est trop élevé) ou du moût cuit (s'il est trop bas) (mai 1988).
+- **Les échantillons du Palio.** Les finalistes de 1988 avaient une acidité de 8,5–10, 65–70 °Brix et un R entre 6,5 et 8. Depuis 1988, la Consorteria constate une dérive vers le sucré et a fixé en 1996 des seuils chimiques décennaux, d'un R maximal de 12,89 en 1997 à 8,52 en 2006 (octobre 1996).
+:::
+::: {.l lang=pt}
+### O que dizem os antigos Notiziari
+
+- **Mosto cozido.** Cozinha-se até cerca de 30 °Brix. Para os barris mãe a Consorteria usa mosto já fermentado, com densidade não superior a 23–28 °Brix (*Notiziario*, abril de 2008, p. 4).
+- **Arranque e acetificação.** Os barris novos são esterilizados e impregnados durante cerca de um mês com vinagre forte; depois enchem-se com uma mistura de vinagre forte de fresca fermentação e mosto cozido, em proporções tais que R (Brix dividido pela acidez) seja cerca de 13. Um barril acrescentado sem impregnação não acetifica e perturba também os barris vizinhos (maio de 1988, pp. 5–6).
+- **O ritmo do ano.** Inoculação do mosto cozido com os fermentos acéticos na primavera, limpeza dos barris no verão, reposições e trasfegas no outono com a lua minguante, recolha do produto pronto no inverno (L. Loli Palazzini, abril de 1998).
+- **Envelhecimento.** O Brix e a acidez aumentam do barril grande para o pequeno, enquanto R desce de cerca de 12–14 para cerca de 7. Numa bateria regular o Brix vai de cerca de 40 a 70 e a acidez de 3,3 a 10 graus (F. Saccani, outubro de 1993). Um barril fora de linha corrige-se substituindo 5–20 % por vinagre forte (se R é demasiado alto) ou por mosto cozido (se é demasiado baixo) (maio de 1988).
+- **As amostras do Palio.** Os finalistas de 1988 tinham acidez 8,5–10, 65–70 °Brix e R entre 6,5 e 8. Desde 1988 a Consorteria nota uma deriva para o doce e em 1996 fixou limiares químicos decenais, de R máximo 12,89 em 1997 a 8,52 em 2006 (outubro de 1996).
+:::
+
+{{< include assets/notiziari.html >}}
+
 ## [La luna]{.l lang=it}[The moon]{.l lang=en}[Der Mond]{.l lang=de}[La luna]{.l lang=es}[La lune]{.l lang=fr}[A lua]{.l lang=pt}
 
 ```{=html}
@@ -901,7 +960,7 @@ Quem quiser se aprofundar nas regras para vender encontra experiências e respos
     L.marker([44.698,10.630]).addTo(map).bindPopup('<b>Reggio Emilia</b>');
     L.marker([44.532,11.020]).addTo(map).bindPopup('<b>Spilamberto</b><br>Consorteria dell\'Aceto Balsamico Tradizionale (1967)');
     var ai=L.circleMarker([44.8291,10.9727],{radius:10,color:'#5a1e26',fillColor:'#f2c14e',fillOpacity:1,weight:3}).addTo(map);
-    ai.bindPopup('<b>Acetaia Insieme</b><br>Via Sott'Argine 26<br>Ponte Motta, frazione di Cavezzo<br>provincia di Modena',{minWidth:200}).openPopup();
+    ai.bindPopup('<b>Acetaia Insieme</b><br>Via Sott\'Argine 26<br>Ponte Motta, frazione di Cavezzo<br>provincia di Modena',{minWidth:200}).openPopup();
     if(window.ResizeObserver){ new ResizeObserver(function(){ map.invalidateSize(); }).observe(document.getElementById('map')); }
   }
   document.addEventListener('DOMContentLoaded', init);
