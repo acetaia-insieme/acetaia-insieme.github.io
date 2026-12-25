@@ -59,7 +59,7 @@ document.addEventListener('DOMContentLoaded', function(){
   if(!window.L) return;
   var map=L.map('map',{scrollWheelZoom:false}).setView([44.8291,10.9727],13);
   L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; OpenStreetMap'}).addTo(map);
-  L.marker([44.8291,10.9727]).addTo(map).bindPopup('<b>Acetaia Insieme</b><br>Via Sott'Argine 26<br>Ponte Motta, frazione di Cavezzo<br>41032, provincia di Modena',{minWidth:200}).openPopup();
+  L.marker([44.8291,10.9727]).addTo(map).bindPopup('<b>Acetaia Insieme</b><br>Via Sott\'Argine 26<br>Ponte Motta, frazione di Cavezzo<br>41032, provincia di Modena',{minWidth:200}).openPopup();
   if(window.ResizeObserver){ new ResizeObserver(function(){ map.invalidateSize(); }).observe(document.getElementById('map')); }
 });
 </script>
