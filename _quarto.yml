@@ -2,12 +2,14 @@ project:
   type: website
   output-dir: docs
   resources:
+    - CNAME
     - assets/clima.json
     - assets/province.json
     - assets/dati_batterie_acetaia_insieme.csv
 
 website:
   title: "Acetaia Insieme"
+  site-url: https://acetaiainsieme.com
   favicon: assets/favicon.svg
   navbar:
     logo: assets/favicon.svg
